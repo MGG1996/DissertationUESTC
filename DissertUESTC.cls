@@ -1847,7 +1847,7 @@
 
 
 % 标准\chapter似乎会在标题上方默认添加大小为\baselineskip的垂直空间
-\titlespacing{\chapter}{0bp}{28bp-\baselineskip}{15bp}
+\titlespacing{\chapter}{0bp}{28bp-\baselineskip}{18bp}
 \titlespacing{\section}{0pt}{18bp}{6bp}
 \titlespacing{\subsection}{0pt}{12bp}{6bp}
 \titlespacing{\subsubsection}{0pt}{12bp}{6bp}
