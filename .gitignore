@@ -1,0 +1,47 @@
+# LaTeX / XeLaTeX auxiliary and build files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.dvi
+*.fdb_latexmk
+*.fls
+*.idx
+*.ilg
+*.ind
+*.lof
+*.log
+*.lot
+*.nav
+*.nlo
+*.nls
+*.out
+*.ps
+*.run.xml
+*.snm
+*.synctex.gz
+*.synctex(busy)
+*.toc
+*.vrb
+*.xdv
+
+# Glossaries / acronyms
+*.acn
+*.acr
+*.alg
+*.glg
+*.glo
+*.gls
+*.ist
+
+# Temporary / backup files
+*.bak
+*.backup
+*.tmp
+*~
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
