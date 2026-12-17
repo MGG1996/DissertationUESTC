@@ -648,7 +648,7 @@
 \setlength{\topmargin}{2cm-1in}
 \setlength{\oddsidemargin}{3cm-1in}
 \setlength{\evensidemargin}{3cm-1in}
-\setlength{\headheight}{9bp}
+\setlength{\headheight}{13bp}
 \setlength{\textwidth}{\paperwidth-6cm}
 \setlength{\textheight}{\paperheight-6cm}
 \setlength{\headsep}{1cm-\headheight}
