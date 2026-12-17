@@ -779,10 +779,10 @@
 %%%%%% 让公式中支持中文，https://zhuanlan.zhihu.com/p/636127392
 \xeCJKsetup{CJKmath=true}
 %% 调整公式段前段后，https://www.zhihu.com/question/379358826
-\abovedisplayskip=8bp plus 1bp minus 1bp
+\abovedisplayskip=6bp plus 1bp minus 1bp
 \abovedisplayshortskip=4bp plus 1bp minus 1bp
-\belowdisplayskip=8bp plus 1bp minus 1bp
-\belowdisplayshortskip=8bp plus 1bp minus 2bp
+\belowdisplayskip=6bp plus 1bp minus 1bp
+\belowdisplayshortskip=4bp plus 1bp minus 1bp
 
 
 \graphicspath{{./fig/}}
