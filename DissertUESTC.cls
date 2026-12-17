@@ -1804,24 +1804,24 @@
 		\sffamily\uestctitleseries\filright%
 		\zihao{4}\setlength{\baselineskip}{20bp}\selectfont%
 	}%
-	{\textbf{\thesection}}%
-	{\wordsep}%
+	{\textbf{\thesection}\enspace}%
+	{0pt}%
 	{}%
 \titleformat{\subsection}[block]%
 	{%
 		\sffamily\uestctitleseries\filright%
 		\zihao{4}\setlength{\baselineskip}{20bp}\selectfont%
 	}%
-	{\textbf{\thesubsection}}%
-	{\wordsep}%
+	{\textbf{\thesubsection}\enspace}%
+	{0pt}%
 	{}%
 \titleformat{\subsubsection}[block]%
 	{%
 		\sffamily\uestctitleseries\filright%
 		\zihao{-4}\setlength{\baselineskip}{20bp}\selectfont%
 	}%
-	{\textbf{\thesubsubsection}}%
-	{\wordsep}%
+	{\textbf{\thesubsubsection}\enspace}%
+	{0pt}%
 	{}%
 
 
