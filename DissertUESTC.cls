@@ -1787,8 +1787,8 @@
 		\thispagestyle{fancy}\sffamily\uestctitleseries\filcenter%
 		\zihao{-3}\setlength{\baselineskip}{20bp}\selectfont%
 	}%
-	{\thechapter}%
-	{\wordsep}%
+	{\thechapter\enspace}%
+	{0pt}%
 	{%
 		\ifthenelse{\equal{\value{chapter}}{1}}%
 			{\stepcounter{pagereset}}%
