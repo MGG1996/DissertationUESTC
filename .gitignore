@@ -40,6 +40,13 @@
 *.tmp
 *~
 
+# Output / build directories
+build/
+out/
+
+# Local latexmk override (keeps tracked Overleaf latexmkrc untouched)
+.latexmkrc
+
 # Editor & OS files
 .vscode/
 .idea/
