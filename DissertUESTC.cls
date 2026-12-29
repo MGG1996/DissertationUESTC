@@ -178,7 +178,7 @@
 \newcommand{\uestcenumerateouterleftmarginwithintheorem}{4em}
 \newcommand{\uestcenumerateouterlabelsepwithintheorem}{-0.2em}
 \newcommand{\uestcenumerateitemindentwithintheorem}{-2.55em}
-\newcommand{\uestctitleseries}{\mdseries}% 本土标题文本黑体不加粗（编号要加粗），留学生标题文本要加粗
+\newcommand{\uestctitleseries}{\mdseries\uestcsftimes}% 本土标题文本黑体不加粗，数字和字母使用加粗Times New Roman；留学生标题整体加粗
 
 % 将上述信息切换成留学生版本
 \newcommand{\changetointernational}{%
@@ -670,6 +670,12 @@
 	BoldItalicFont=timesbi,
 	Path=./font/,
 ]  % 英文正文无衬线字体
+\newfontfamily\uestcsftimes{timesbd}[
+	BoldFont=timesbd,
+	ItalicFont=timesbi,
+	BoldItalicFont=timesbi,
+	Path=./font/,
+]  % 中文黑体标题/定理头中的数字和英文使用加粗Times New Roman字体
 % \setmonofont{Times New Roman}  % 英文正文等宽字体
 \setCJKmainfont{SimSun}[
 	AutoFakeBold=3,
@@ -1912,7 +1918,7 @@
 	\hspace*{-\@pnumwidth}}
 \titlecontents{chapter}[0bp]
 	{\sffamily\uestctitleseries\zihao{-4}\setlength{\baselineskip}{20bp}\selectfont\filright}
-	{\contentspush{\thecontentslabel\enspace}}{}{\mdseries~\titlerule*[4bp]{.}\contentspage}% \thecontentspage按页码的实际宽度排版，titletoc宏包默认的\contentspage按所有页码的最长宽度排版
+	{\contentspush{\thecontentslabel\enspace}}{}{\mdseries\rmfamily~\titlerule*[4bp]{.}\contentspage}% \thecontentspage按页码的实际宽度排版，titletoc宏包默认的\contentspage按所有页码的最长宽度排版；\rmfamily取消对目录中黑体标题后的导航线和页码的加粗
 \titlecontents{section}[\tocsecindent]
 	{\zihao{-4}\setlength{\baselineskip}{20bp}\selectfont\filright}
 	{\contentspush{\thecontentslabel\enspace}}{}{~\titlerule*[4bp]{.}\contentspage}
@@ -2119,7 +2125,7 @@
 		}%
 	} % <主体字体> 如 \itshape
 	{\parindent} % <缩进长度> 若留空，则无缩进；可以使用 \parindent 进行正常段落缩进
-	{\sffamily} % <定理头字体> 如 \bfseries
+	{\sffamily\uestcsftimes} % <定理头字体> 如 \bfseries。当前为黑体不加粗，但数字和字母是加粗Times New Roman
 	{} % <定理头后的标点符号> 如点号、冒号
 	{ } % <定理头后的间距> 不可留空，若设置为 { }，则表示正常词间间距；若设置为 {\newline}，则环境内容开启新行
 	{\thmname{#1}~\thmnumber{#2}\thmnote{（#3）}} % <定理头格式指定> 一般留空。这里修改中文论文的定理名分隔符为中文括号，默认是英文括号，https://ask.latexstudio.net/index.php/ask/question/17399.html
