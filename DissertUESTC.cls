@@ -1788,7 +1788,7 @@
 		\zihao{-3}\setlength{\baselineskip}{20bp}\selectfont%
 	}%
 	{\thechapter}%
-	{\wordsep}%
+	{0.5em}%
 	{%
 		\ifthenelse{\equal{\value{chapter}}{1}}%
 			{\stepcounter{pagereset}}%
@@ -1805,7 +1805,7 @@
 		\zihao{4}\setlength{\baselineskip}{20bp}\selectfont%
 	}%
 	{\textbf{\thesection}}%
-	{\wordsep}%
+	{0.5em}%
 	{}%
 \titleformat{\subsection}[block]%
 	{%
@@ -1813,7 +1813,7 @@
 		\zihao{4}\setlength{\baselineskip}{20bp}\selectfont%
 	}%
 	{\textbf{\thesubsection}}%
-	{\wordsep}%
+	{0.5em}%
 	{}%
 \titleformat{\subsubsection}[block]%
 	{%
@@ -1821,7 +1821,7 @@
 		\zihao{-4}\setlength{\baselineskip}{20bp}\selectfont%
 	}%
 	{\textbf{\thesubsubsection}}%
-	{\wordsep}%
+	{0.5em}%
 	{}%
 
 
